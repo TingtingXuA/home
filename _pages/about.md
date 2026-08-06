@@ -7,12 +7,14 @@ redirect_from:
   - /about.html
 ---
 
-Welcome to my homepage! I am Xu Tingting, currently a Postdoc Researcher in Hong Kong University of Science and Technology iSING Lab, worked with [Prof. Kai Chen](https://cse.hkust.edu.hk/~kaichen/). I received my Ph.D. in school of computer from Nanjing University, supervised by [Prof. Baoliu Ye](https://cs.nju.edu.cn/yebl) and [Prof. Xiaoliang Wang](https://cs.nju.edu.cn/wangxiaoliang/) in DISLAB in 2025. Before that, I received my B.E. in School of Computer and Science from Hunan University (Outstanding Graduate) in 2019. Feel free to reach out if you are interested in my work.
+Welcome to my homepage! I am Xu Tingting, currently Assistant Professor in Shenzhen University, worked with [Prof. Laizhong Cui](https://csse.szu.edu.cn/staff/cuilz/eng/index.html). Before joined Shenzhen University, I was Post-Doc Fellow in Hong Kong University of Science and Technology iSING Lab, worked with [Prof. Kai Chen](https://cse.hkust.edu.hk/~kaichen/). I received my Ph.D. in school of computer from Nanjing University, supervised by [Prof. Baoliu Ye](https://cs.nju.edu.cn/yebl) and [Prof. Xiaoliang Wang](https://cs.nju.edu.cn/wangxiaoliang/) in DISLAB in 2025. Before that, I received my B.E. in School of Computer and Science from Hunan University (Outstanding Graduate) in 2019. Feel free to reach out if you are interested in my work.
+
+欢迎对相关方向感兴趣的同学与我联系 ！^-^
 
 News
 ======
-- Apr. 2026 Joined iSING lab as a Post-doc.
-- Jul. 2025 start internship in iSING Lab.
+- Jul. 2026 Joined Shenzhen University as Assistant Professor.
+- Jul. 2025 started internship in iSING Lab.
 
 <!-- This is the front page of a website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the repository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, teaching, a portfolio, blog posts, and a dynamically-generated CV. Incidentally, these same features make it a great template for anyone that needs to show off a professional template!
 
