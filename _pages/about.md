@@ -13,6 +13,7 @@ Welcome to my homepage! I am Xu Tingting, currently Assistant Professor in Shenz
 
 News
 ======
+- Nov. 2026 Our paper [Towards Scale-Up Networking: Challenges and Open Questions](https://arxiv.org/abs/2611.26156) is now available on arXiv. We welcome everyone to join the discussion and share suggestions for future versions!
 - Jul. 2026 Joined Shenzhen University as Assistant Professor.
 - Jul. 2025 started internship in iSING Lab.
 
