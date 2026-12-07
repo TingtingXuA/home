@@ -249,7 +249,22 @@
     font-size: 1.125em;
   }
 
+  .list__item + .list__item {
+    margin-top: 0.85em;
+  }
+
   .archive__item-title {
+    margin: 0 0 0.25em;
     font-size: 1em;
+  }
+
+  .archive__item p {
+    margin: 0 0 0.25em;
+    line-height: 1.4;
+  }
+
+  .publication-ccf-rank {
+    white-space: nowrap;
+    font-weight: 600;
   }
 }
