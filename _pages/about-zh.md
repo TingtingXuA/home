@@ -11,7 +11,12 @@ author_profile: true
 
 最新动态
 ======
+- 2026 年 12 月，我的博士论文入选[2026 年 CCF 网络与数据通信博士论文激励计划](https://mp.weixin.qq.com/s/a6vUKwVrv3LG7rKUPhFC6A)。
 - 2026 年 7 月，加入深圳大学，任助理教授。
 - 2025 年 7 月，加入香港科技大学 iSING 实验室开展实习研究。
+
+荣誉与奖励
+======
+- [2026 年 CCF 网络与数据通信博士论文激励计划](https://mp.weixin.qq.com/s/a6vUKwVrv3LG7rKUPhFC6A)。
 
 <p><a href="{{ '/' | relative_url }}" lang="en">English version</a></p>

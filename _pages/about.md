@@ -13,9 +13,14 @@ Welcome to my homepage! I am Xu Tingting, currently Assistant Professor in Shenz
 
 News
 ======
+- Dec. 2026 My doctoral dissertation was selected for the [2026 CCF Doctoral Dissertation Incentive Program (Technical Committee on Networks and Data Communications)](https://mp.weixin.qq.com/s/a6vUKwVrv3LG7rKUPhFC6A).
 - Nov. 2026 Our paper [Towards Scale-Up Networking: Challenges and Open Questions](https://arxiv.org/abs/2611.26156) is now available on arXiv. We welcome everyone to join the discussion and share suggestions for future versions!
 - Jul. 2026 Joined Shenzhen University as Assistant Professor.
 - Jul. 2025 started internship in iSING Lab.
+
+Awards
+======
+- [2026 CCF Doctoral Dissertation Incentive Program (Technical Committee on Networks and Data Communications)](https://mp.weixin.qq.com/s/a6vUKwVrv3LG7rKUPhFC6A).
 
 <!-- This is the front page of a website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the repository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, teaching, a portfolio, blog posts, and a dynamically-generated CV. Incidentally, these same features make it a great template for anyone that needs to show off a professional template!
 
