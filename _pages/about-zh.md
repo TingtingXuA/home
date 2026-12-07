@@ -12,6 +12,7 @@ author_profile: true
 最新动态
 ======
 - 2026 年 12 月，我的博士论文入选[2026 年 CCF 网络与数据通信博士论文激励计划](https://mp.weixin.qq.com/s/a6vUKwVrv3LG7rKUPhFC6A)。
+- 2026 年 11 月，我们的论文 [Towards Scale-Up Networking: Challenges and Open Questions](https://arxiv.org/abs/2611.26156) 已在 arXiv 上发布预印本。欢迎大家一起讨论，并为后续版本提出建议！
 - 2026 年 7 月，加入深圳大学，任助理教授。
 - 2025 年 7 月，加入香港科技大学 iSING 实验室开展实习研究。
 
